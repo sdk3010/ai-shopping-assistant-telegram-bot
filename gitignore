@@ -1,0 +1,26 @@
+# Environment and secrets
+.env
+*.env
+secrets.json
+config.local.json
+
+# n8n local data
+.n8n/
+n8n-data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Node modules (if any local scripts added)
+node_modules/
